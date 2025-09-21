@@ -61,7 +61,7 @@ export default function App() {
       <ThemeLightDark></ThemeLightDark>
       <hr />
 
-      <h2>Ex07</h2>
+      <h2>Ex07, Ex08</h2>
       <Register></Register>
       <hr />
       <Login></Login>
